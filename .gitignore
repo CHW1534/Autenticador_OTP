@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+.env
+ENV/
+bin/
+include/
+lib/
+lib64/
+
+# Packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Editors and IDEs
+.idea/  # For JetBrains IDEs like PyCharm
+.vscode/ # For VS Code
+.cache/
+
+# FastAPI specific files
+.env # Environment file for secrets/settings
+*.sqlite
+*.db
+test.db
+log.txt
+
+# OS and misc
+.DS_Store # macOS
+*.swp # Vim
